@@ -1,0 +1,17 @@
+theme,sentiment_label,count
+ai-Advertisement,0,4884
+ai-Advertisement,1,5015
+ai-car,0,4590
+ai-car,1,4309
+ai-fashion,0,3994
+ai-fashion,1,3316
+ai-food,0,4620
+ai-food,1,3314
+ai-literature,0,5435
+ai-literature,1,5317
+ai-print,0,692
+ai-print,1,871
+ai-sport,0,3617
+ai-sport,1,4706
+ai-technology,0,2541
+ai-technology,1,3054
